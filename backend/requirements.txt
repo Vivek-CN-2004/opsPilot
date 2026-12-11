@@ -1,0 +1,20 @@
+# Synced with backend/pyproject.toml (pip install -e ".[dev]" also installs these dependencies)
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
+pydantic-settings>=2.2.0
+email-validator>=2.1.0
+sqlalchemy>=2.0.30
+alembic>=1.13.0
+psycopg[binary]>=3.1.18
+pgvector>=0.3.0
+python-dotenv>=1.0.1
+pyjwt>=2.8.0
+pwdlib[argon2]>=0.2.0
+python-multipart>=0.0.9
+pymupdf>=1.24.0
+python-docx>=1.1.0
+langchain-core>=0.3.0
+langchain-text-splitters>=0.3.0
+langchain-google-genai>=2.0.0
+langgraph>=0.2.0
